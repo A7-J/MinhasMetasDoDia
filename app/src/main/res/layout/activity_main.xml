@@ -1,0 +1,77 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:text="Minhas Metas do Dia"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Meta 1 -->
+    <CheckBox
+        android:id="@+id/meta1"
+        android:text="Meta 1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/descricao1"
+        android:hint="Descreva sua meta 1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Meta 2 -->
+    <CheckBox
+        android:id="@+id/meta2"
+        android:text="Meta 2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/descricao2"
+        android:hint="Descreva sua meta 2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Meta 3 -->
+    <CheckBox
+        android:id="@+id/meta3"
+        android:text="Meta 3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/descricao3"
+        android:hint="Descreva sua meta 3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Barra de progresso -->
+    <ProgressBar
+        android:id="@+id/progresso"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="3"
+        android:progress="0"
+        android:layout_marginTop="16dp" />
+
+    <!-- Botão de reset -->
+    <Button
+        android:id="@+id/resetButton"
+        android:text="Resetar Metas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" />
+</LinearLayout>
+</ScrollView>
